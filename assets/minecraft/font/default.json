@@ -27,8 +27,8 @@
     {
       "type": "bitmap",
       "file": "flashcube:font/logo_mystery.png",
-      "height": 24,
-      "ascent": 18,
+      "height": 32,
+      "ascent": 26,
       "chars": [
         "\ue010\ue011\ue012\ue013"
       ]
