@@ -154,6 +154,13 @@
           "type": "minecraft:model",
           "model": "flashcube:item/mystery_ability_food"
         }
+      },
+      {
+        "threshold": 3007,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/paper"
+        }
       }
     ]
   }
