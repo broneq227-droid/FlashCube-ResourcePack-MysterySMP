@@ -1,4 +1,4 @@
-# FlashCube - Mystery SMP resource pack
+# FlashCube - paczka zasobow (Mystery SMP + logo SkyPvP)
 
-Paczka zasobow dla trybu Mystery SMP (tekstura Mystery Boxa z tęczowym znakiem zapytania).
-Zip: `FlashCube-Mystery.zip`.
+Zip: `FlashCube-Mystery.zip`. Zawiera zasoby SkyPvP (logo sidebaru, itemy) oraz Mystery SMP
+(Mystery Box, ikony umiejetnosci).
