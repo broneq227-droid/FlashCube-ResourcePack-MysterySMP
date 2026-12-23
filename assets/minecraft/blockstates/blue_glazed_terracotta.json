@@ -1,0 +1,1 @@
+{"variants":{"facing=south":{"model":"mystic:item/mystery_box"},"facing=west":{"model":"mystic:item/mystery_box","y":90},"facing=north":{"model":"mystic:item/mystery_box","y":180},"facing=east":{"model":"mystic:item/mystery_box","y":270}}}
