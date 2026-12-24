@@ -32,6 +32,15 @@
       "chars": [
         "\ue010\ue011\ue012\ue013"
       ]
+    },
+    {
+      "type": "bitmap",
+      "file": "flashcube:font/abilities.png",
+      "height": 10,
+      "ascent": 8,
+      "chars": [
+        "\ue020\ue021\ue022\ue023\ue024\ue025"
+      ]
     }
   ]
 }
