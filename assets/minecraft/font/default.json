@@ -36,8 +36,8 @@
     {
       "type": "bitmap",
       "file": "flashcube:font/abilities.png",
-      "height": 10,
-      "ascent": 8,
+      "height": 11,
+      "ascent": 9,
       "chars": [
         "\ue020\ue021\ue022\ue023\ue024\ue025"
       ]
