@@ -95,6 +95,15 @@
   },
   {
    "type": "bitmap",
+   "file": "flashcube:font/hour/card_8.png",
+   "height": 18,
+   "ascent": 10,
+   "chars": [
+    "\ue140\ue141\ue142\ue143\ue144\ue145\ue146\ue147"
+   ]
+  },
+  {
+   "type": "bitmap",
    "file": "minecraft:font/ascii.png",
    "ascent": 5,
    "chars": [
