@@ -41,6 +41,15 @@
       "chars": [
         "\ue020\ue021\ue022\ue023\ue024\ue025"
       ]
+    },
+    {
+      "type": "bitmap",
+      "file": "flashcube:font/black.png",
+      "height": 256,
+      "ascent": 125,
+      "chars": [
+        "\ue030"
+      ]
     }
   ]
 }
